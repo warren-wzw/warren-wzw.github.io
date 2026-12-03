@@ -703,6 +703,18 @@ main {
 
 .about-text p { margin-bottom: 15px; }
 
+/* academic titles after advisor names, e.g. (IEEE Fellow | ...) */
+.about-text .advisor-title {
+  display: inline; /* override the global span { display: block } reset */
+  color: #9ca3af; /* dark theme (default): lighter gray for contrast */
+  font-size: 0.85em;
+  font-style: italic;
+  font-weight: 400;
+  overflow-wrap: break-word;
+}
+
+[data-theme="light"] .about-text .advisor-title { color: #6b7280; }
+
 .about-text .news-title {
   color: var(--white-2);
   font-family: var(--ff-poppins);
